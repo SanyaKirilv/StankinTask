@@ -1,3 +1,5 @@
+Library/Bee/artifacts/mvdfrm/Unity.2D.Sprite.AIIntegration.Editor.ref.dll_5FFAA0D4416982CE.mvfrm
+Library/Bee/artifacts/mvdfrm/Unity.2D.Sprite.Editor.ref.dll_A298F0F0964CDA5C.mvfrm
 Library/Bee/artifacts/mvdfrm/Unity.EditorCoroutines.Editor.ref.dll_728C78151872B5E7.mvfrm
 Library/Bee/artifacts/mvdfrm/Unity.InputSystem.ForUI.ref.dll_AAF6E30B590FA4FC.mvfrm
 Library/Bee/artifacts/mvdfrm/Unity.InputSystem.ref.dll_62EC740DD3AB3A8D.mvfrm
@@ -88,7 +90,6 @@ Library/Bee/artifacts/mvdfrm/UnityEditor.VFXModule.dll_A28C18180DCECBAC.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEditor.VideoModule.dll_268F6B3F53345DBF.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEditor.XRModule.dll_F52C798BA1723C5A.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_32C4963C9751A027.mvfrm
-Library/Bee/artifacts/mvdfrm/UnityEngine.AdaptivePerformanceModule.dll_9F8342ADFAD06393.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_B296836385B397A3.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_8D7EE53494732EE1.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_5354184A80B39D0D.mvfrm
@@ -158,7 +159,6 @@ Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAudioModule.dll_6906C557
 Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_524A96DEDE6B04B9.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_D1B8BC0A83E9E3A6.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestWWWModule.dll_DC87DA05D6A45E22.mvfrm
-Library/Bee/artifacts/mvdfrm/UnityEngine.VectorGraphicsModule.dll_E2E96CC314E6D609.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.VehiclesModule.dll_BF6E118855306892.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_AEADBA6B7D7ED9B1.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.VideoModule.dll_ECBC27A384B18E64.mvfrm
@@ -166,4 +166,4 @@ Library/Bee/artifacts/mvdfrm/UnityEngine.VirtualTexturingModule.dll_9456469F667C
 Library/Bee/artifacts/mvdfrm/UnityEngine.VRModule.dll_00DC481683B522C7.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.WindModule.dll_C3DFC7672CDD82C3.mvfrm
 Library/Bee/artifacts/mvdfrm/UnityEngine.XRModule.dll_339B0B1B0CEF7025.mvfrm
-Library/Bee/artifacts/mvdfrm/Unity.VisualScripting.Antlr3.Runtime.dll_09E3B58BCA4FB048.mvfrm
+Library/Bee/artifacts/mvdfrm/Unity.VisualScripting.Antlr3.Runtime.dll_8189EC8801BEEB18.mvfrm

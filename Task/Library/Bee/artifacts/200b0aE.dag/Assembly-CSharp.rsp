@@ -132,6 +132,7 @@
 -define:TEXTCORE_FONT_ENGINE_1_5_OR_NEWER
 -define:TEXTCORE_TEXT_ENGINE_1_5_OR_NEWER
 -define:TEXTCORE_FONT_ENGINE_1_6_OR_NEWER
+-define:UnityExtensions
 -define:CSHARP_7_OR_LATER
 -define:CSHARP_7_3_OR_NEWER
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/PlaybackEngines/AndroidPlayer/Unity.Android.Gradle.dll"
@@ -196,7 +197,6 @@
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEditor.VideoModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEditor.XRModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll"
--r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.AdaptivePerformanceModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.AIModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.AndroidJNIModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.AnimationModule.dll"
@@ -266,7 +266,6 @@
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll"
--r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.VectorGraphicsModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.VehiclesModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.VFXModule.dll"
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/Managed/UnityEngine/UnityEngine.VideoModule.dll"
@@ -398,8 +397,21 @@
 -r:"/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/Scripting/NetStandard/ref/2.1.0/netstandard.dll"
 -r:"Library/PackageCache/com.unity.ext.nunit@d8c07649098d/net40/unity-custom/nunit.framework.dll"
 -r:"Library/PackageCache/com.unity.testtools.codecoverage@e4e5058206c0/lib/ReportGenerator/ReportGeneratorMerged.dll"
--r:"Library/PackageCache/com.unity.visualscripting@191c0d7e3b69/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
+-r:"Library/PackageCache/com.unity.visualscripting@6279e2b7c485/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll"
+-r:"Library/PackageCache/jillejr.newtonsoft.json-for-unity@f2c6cb098178/Plugins/Newtonsoft.Json Editor/Newtonsoft.Json.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/Extensions.Unity.ImageLoader.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/Extensions.Unity.ImageLoader.Samples.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/Nobi.UiRoundedCorners.Editor.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/Nobi.UiRoundedCorners.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/UniTask.Addressables.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/UniTask.DOTween.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/UniTask.Linq.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/UniTask.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/UniTask.TextMeshPro.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/Unity.2D.Sprite.AIIntegration.Editor.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/Unity.2D.Sprite.Editor.ref.dll"
 -r:"Library/Bee/artifacts/200b0aE.dag/Unity.EditorCoroutines.Editor.ref.dll"
+-r:"Library/Bee/artifacts/200b0aE.dag/unity.extensions.ref.dll"
 -r:"Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.ForUI.ref.dll"
 -r:"Library/Bee/artifacts/200b0aE.dag/Unity.InputSystem.ref.dll"
 -r:"Library/Bee/artifacts/200b0aE.dag/Unity.InternalAPIEngineBridge.004.ref.dll"
@@ -435,6 +447,7 @@
 "Assets/Application/Code/Controller.cs"
 "Assets/Application/Code/Conveuyor.cs"
 "Assets/Application/Code/Hand.cs"
+"Assets/Application/Code/Value.cs"
 -langversion:9.0
 /deterministic
 /optimize+

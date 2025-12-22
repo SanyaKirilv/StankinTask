@@ -1,25 +1,66 @@
 using System;
+using Cysharp.Threading.Tasks;
+using UnityExtensions;
 using System.Collections.Generic;
-using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class Controller : MonoBehaviour
 {
+    public string API;
+    public string LocalJSON;
+    public Value Value;
+
     public Transform Cube;
-    public float Duration;
-    public Button Button;
+    public Transform Cylinder;
 
     private void Start()
     {
-        Button.onClick.AddListener(Spawn);
+        GetValue().Forget();
     }
 
-    private async void Spawn()
+    private async UniTask GetValue()
     {
-        Instantiate(Cube, this.transform);
-        Button.interactable = false;
-        await Task.Delay(TimeSpan.FromSeconds(Duration));
-        Button.interactable = true;
+        Response response = await NetworkUtility.Request.Get.Data(API, timeout: 4);
+        DebugLog.Assert(response.Success, response.JSON, response.JSON);
+
+        if (!response.Success)
+        {
+            response.JSON = LocalJSON;
+        }
+
+        Value = response.Convert<Value>();
+        
+        for (int i = 0; i < Value.elements.Count; i++)
+        {
+            Element element = Value.elements[i];
+            Spawn(element);
+            await UniTask.Delay(TimeSpan.FromSeconds(element.delay));
+        }
+    }
+
+    private void Spawn(Element element)
+    {
+        Transform prefab = GetTransform(element.name);
+        GameObject go = Instantiate(prefab.gameObject, element.size, Quaternion.identity, this.transform);
+        
+        MeshRenderer renderer = go.GetComponent<MeshRenderer>();
+        if (renderer != null)
+        {
+            renderer.material.color = element.color;
+        }
+    }
+
+    private Transform GetTransform(string name)
+    {
+        switch (name)
+        {
+            case "Cube":
+                return Cube;
+            case "Cylinder":
+                return Cylinder;
+            default:
+                return Cube;
+        }
     }
 }

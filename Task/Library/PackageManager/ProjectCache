@@ -5,18 +5,26 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639020085290000000
-    m_Hash: 1589221789
+      ticks: 639020088390000000
+    m_Hash: 3906903480
   m_LockFileStatus:
     m_FilePath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639020085320000000
-    m_Hash: 3553890176
+      ticks: 639020089990000000
+    m_Hash: 269013636
 m_EmbeddedPackageManifests:
-  m_ManifestsStatus: {}
+  m_ManifestsStatus:
+    /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions/package.json:
+      m_FilePath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions/package.json
+      m_PathExists: 1
+      m_ContentTrackingEnabled: 1
+      m_ModificationDate:
+        serializedVersion: 2
+        ticks: 639020088390000000
+      m_Hash: 90999025
 m_LocalPackages:
   m_LocalFileStatus: []
 m_ProjectPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages
@@ -328,12 +336,12 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.inputsystem@1.15.0
+- packageId: com.unity.inputsystem@1.14.2
   testable: 0
   isDirectDependency: 1
-  version: 1.15.0
+  version: 1.14.2
   source: 1
-  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.inputsystem@85cf3259697c
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.inputsystem@be6c4fd0abf5
   assetPath: Packages/com.unity.inputsystem
   name: com.unity.inputsystem
   displayName: Input System
@@ -454,13 +462,13 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638950913550660000
-  documentationUrl: https://docs.unity3d.com/Packages/com.unity.inputsystem@1.15/manual/index.html
+  datePublishedTicks: 638900632848680000
+  documentationUrl: https://docs.unity3d.com/Packages/com.unity.inputsystem@1.14/manual/index.html
   hasRepository: 1
   repository:
     type: git
     url: https://github.com/Unity-Technologies/InputSystem.git
-    revision: 58a055af3beab70a54c4c6dd20c42aa2ede2f7bd
+    revision: 027f642a18cfac51abd465bf1e4b777316db0696
     path: 
   unityLifecycle:
     version: 1.15.0
@@ -474,39 +482,15 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Changed\n- Expanded `RebindingUISample` to include
-    a \"game mode\" state and a \"menu state\" to be more similar to a real game.
-    Also added action-performed indicators (`InputActionIndicator`) illustrating
-    when actions get triggered.\n\n### Added\n- Exposed MediaPlayPause, MediaRewind,
-    MediaForward keys on Keyboard.\n- Added a new fluent API `WithSuppressedActionPropagation()`
-    to `UnityEngine.InputSystem.InputActionRebindingExtensions` that allows suppressing
-    actions from firing during interactive rebinding while allowing state updates
-    to avoid actions triggering after state event suppression (default). ISXB-1546.\n-
-    Added a new Monobehavior `InputActionLabel` to rebinding sample to allow dynamic
-    text showing relevant binding for an `InputAction`.\n\n### Fixed\n- Fixed an
-    issue in `RebindingUISample` that fired actions bound to the same control as
-    the target control in a rebinding process. ISXB-1524.\n- Fixed an issue in `RebindingUISample`
-    preventing UI navigation without Keyboard and Mouse present.\n- Fixed an issue
-    in `RebindActionUI` which resulted in active binding not being shown after a
-    scene reload. ISXB-1588.\n- Fixed an issue in `GamepadIconExample` which resulted
-    in icons for left and right triggers not being displayed after a rebind to the
-    exact same controls. ISXB-1593.\n- Fixed the compilation warnings when used with
-    Unity 6.4 (ISX-2349).\n- Fixed an issue where `InputSystemUIInputModule.localMultiPlayerRoot`
-    could not be set to `null` when using `MultiplayerEventSystem`. [ISXB-1610](https://issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1610)\n-
-    Fixed an issue in `Keyboard` where the sub-script operator would return a `null`
-    key control for the deprecated key `Key.IMESelected`. Now, an aliased `KeyControl`mapping
-    to the IMESelected bit is returned for compability reasons. It is still strongly
-    advised to not rely on this key since `IMESelected` bit isn''t strictly a key
-    and will be removed from the `Key` enumeration type in a future major revision.
-    [ISXB-1541](https://issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1541).\n-
-    Fixed InputControl picker not updating correctly when the Input Actions Window
-    was dirty. [ISXB-1221](https://issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1221)\n-
-    Fixed formatting issues on processor documentation page"}'
+  upmReserved: '{"changelog":"### Fixed\n- Fixed an issue where using Pen devices
+    on Android tablets would result in double clicks for UI interactions. [ISXB-1456](https://issuetracker.unity3d.com/product/unity/issues/guid/ISXB-1456)\n-
+    Fixed an issue preventing an embedded platform from being released. It adds back
+    some `#defines` to `XRSupport` and `InputDeviceCharacteristics`."}'
   assetStore:
     productId: 
-  fingerprint: 85cf3259697cccae3fcad0fbeb83999f03182c32
+  fingerprint: be6c4fd0abf5b9b45f956b97294032a67f3c2f4d
   editorCompatibility:
-    compatibilityLevel: 0
+    compatibilityLevel: 1
     minimumPackageVersion: 1.15.0
     minimumUnityVersion: 2021.3
   compliance:
@@ -907,12 +891,12 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.visualscripting@1.9.9
+- packageId: com.unity.visualscripting@1.9.7
   testable: 0
   isDirectDependency: 1
-  version: 1.9.9
+  version: 1.9.7
   source: 1
-  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.visualscripting@191c0d7e3b69
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.visualscripting@6279e2b7c485
   assetPath: Packages/com.unity.visualscripting
   name: com.unity.visualscripting
   displayName: Visual Scripting
@@ -998,13 +982,13 @@ m_ResolvedPackages:
   entitlements:
     licensingModel: 1
   isAssetStorePackage: 0
-  datePublishedTicks: 638965671307960000
+  datePublishedTicks: 638835226812630000
   documentationUrl: 
   hasRepository: 1
   repository:
     type: git
     url: https://github.cds.internal.unity3d.com/unity/com.unity.visualscripting.git
-    revision: 2bb93a09becf00b2343d1c670afbf3836f170f55
+    revision: 8292335505915a41ec7c5cc8e08ac436e24120a9
     path: 
   unityLifecycle:
     version: 1.9.9
@@ -1018,14 +1002,20 @@ m_ResolvedPackages:
   git:
     hash: 
     revision: 
-  upmReserved: '{"changelog":"### Fixed\n- Fixed broken links to example codes in
-    API documentation.\n\n### Changed\n- Adds alt texts to images in documentation
-    to increase accessibility for screen readers."}'
+  upmReserved: '{"changelog":"### Fixed\n- Fixed a warning \"Unable to load Unity.Android.Gradle''s
+    referenced assembly NiceIO\" when scanning assemblies. [UVSB-2594](https://issuetracker.unity3d.com/product/unity/issues/guid/UVSB-2594)\n-
+    Fixed error when trying to load fuzzy finder on multi screen setup on Mac. [UVSB-2419](https://issuetracker.unity3d.com/product/unity/issues/guid/UVSB-2419)\n-
+    Fixed the `AOTSafeMode` project setting appearing in the Editor Preferences window.
+    It is now shown in the Project Settings tab for Visual Scripting. [UVSB-2590](https://issuetracker.unity3d.com/product/unity/issues/guid/UVSB-2590)\n-
+    Fixed possible crash on VisionOS. [UVSB-2565](https://issuetracker.unity3d.com/product/unity/issues/guid/UVSB-2565)\n\n###
+    Changed\n- The `AOTSafeMode` project setting has been marked as not visible,
+    it will no longer be included when calling `ConfigurationPanel.GetSearchKeywords`.
+    [UVSB-2590](https://issuetracker.unity3d.com/product/unity/issues/guid/UVSB-2590)"}'
   assetStore:
     productId: 
-  fingerprint: 191c0d7e3b69bc0df1b6fed3a997c4c3a765ef6a
+  fingerprint: 6279e2b7c4858e56cca7f367cd38c49ef66778c9
   editorCompatibility:
-    compatibilityLevel: 0
+    compatibilityLevel: 1
     minimumPackageVersion: 1.9.9
     minimumUnityVersion: 2021.3
   compliance:
@@ -1061,89 +1051,6 @@ m_ResolvedPackages:
     deprecated: []
   dependencies: []
   resolvedDependencies: []
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-    configSource: 0
-    compliance:
-      status: 0
-      violations: []
-  hideInEditor: 1
-  entitlements:
-    licensingModel: 0
-  isAssetStorePackage: 0
-  datePublishedTicks: 0
-  documentationUrl: 
-  hasRepository: 0
-  repository:
-    type: 
-    url: 
-    revision: 
-    path: 
-  unityLifecycle:
-    version: 1.0.0
-    nextVersion: 
-    recommendedVersion: 
-    isDeprecated: 0
-    deprecationMessage: 
-    isDiscoverable: 1
-  isDeprecated: 0
-  deprecationMessage: 
-  git:
-    hash: 
-    revision: 
-  upmReserved: 
-  assetStore:
-    productId: 
-  fingerprint: 
-  editorCompatibility:
-    compatibilityLevel: 0
-    minimumPackageVersion: 1.0.0
-    minimumUnityVersion: 
-  compliance:
-    status: 0
-    violation:
-      scopePatternExpression: 
-      message: 
-      readMoreLink: 
-- packageId: com.unity.modules.adaptiveperformance@1.0.0
-  testable: 0
-  isDirectDependency: 1
-  version: 1.0.0
-  source: 2
-  resolvedPath: /Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/com.unity.modules.adaptiveperformance
-  assetPath: Packages/com.unity.modules.adaptiveperformance
-  name: com.unity.modules.adaptiveperformance
-  displayName: Adaptive Performance
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: module
-  description: 'Adaptive Performance is a built-in module that allows users to adjust
-    settings based on performance metrics. Scripting API: https://docs.unity3d.com/ScriptReference/UnityEngine.AdaptivePerformanceModule.html'
-  errors: []
-  versions:
-    all:
-    - 1.0.0
-    compatible:
-    - 1.0.0
-    recommended: 1.0.0
-    deprecated: []
-  dependencies:
-  - name: com.unity.modules.subsystems
-    version: 1.0.0
-  resolvedDependencies:
-  - name: com.unity.modules.subsystems
-    version: 1.0.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
   keywords: []
   registry:
     id: main
@@ -3297,102 +3204,6 @@ m_ResolvedPackages:
       scopePatternExpression: 
       message: 
       readMoreLink: 
-- packageId: com.unity.modules.vectorgraphics@1.0.0
-  testable: 0
-  isDirectDependency: 1
-  version: 1.0.0
-  source: 2
-  resolvedPath: /Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/com.unity.modules.vectorgraphics
-  assetPath: Packages/com.unity.modules.vectorgraphics
-  name: com.unity.modules.vectorgraphics
-  displayName: Vector Graphics
-  author:
-    name: 
-    email: 
-    url: 
-  category: 
-  type: module
-  description: 
-  errors: []
-  versions:
-    all:
-    - 1.0.0
-    compatible:
-    - 1.0.0
-    recommended: 1.0.0
-    deprecated: []
-  dependencies:
-  - name: com.unity.modules.uielements
-    version: 1.0.0
-  - name: com.unity.modules.imageconversion
-    version: 1.0.0
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  resolvedDependencies:
-  - name: com.unity.modules.uielements
-    version: 1.0.0
-  - name: com.unity.modules.ui
-    version: 1.0.0
-  - name: com.unity.modules.imgui
-    version: 1.0.0
-  - name: com.unity.modules.jsonserialize
-    version: 1.0.0
-  - name: com.unity.modules.hierarchycore
-    version: 1.0.0
-  - name: com.unity.modules.physics
-    version: 1.0.0
-  - name: com.unity.modules.imageconversion
-    version: 1.0.0
-  keywords: []
-  registry:
-    id: main
-    name: 
-    url: https://packages.unity.com
-    scopes: []
-    isDefault: 1
-    capabilities: 7
-    configSource: 0
-    compliance:
-      status: 0
-      violations: []
-  hideInEditor: 1
-  entitlements:
-    licensingModel: 0
-  isAssetStorePackage: 0
-  datePublishedTicks: 0
-  documentationUrl: 
-  hasRepository: 0
-  repository:
-    type: 
-    url: 
-    revision: 
-    path: 
-  unityLifecycle:
-    version: 1.0.0
-    nextVersion: 
-    recommendedVersion: 
-    isDeprecated: 0
-    deprecationMessage: 
-    isDiscoverable: 1
-  isDeprecated: 0
-  deprecationMessage: 
-  git:
-    hash: 
-    revision: 
-  upmReserved: 
-  assetStore:
-    productId: 
-  fingerprint: 
-  editorCompatibility:
-    compatibilityLevel: 0
-    minimumPackageVersion: 1.0.0
-    minimumUnityVersion: 
-  compliance:
-    status: 0
-    violation:
-      scopePatternExpression: 
-      message: 
-      readMoreLink: 
 - packageId: com.unity.modules.vehicles@1.0.0
   testable: 0
   isDirectDependency: 1
@@ -3815,6 +3626,685 @@ m_ResolvedPackages:
     compatibilityLevel: 0
     minimumPackageVersion: 1.0.0
     minimumUnityVersion: 
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.2d.sprite@1.0.0
+  testable: 0
+  isDirectDependency: 1
+  version: 1.0.0
+  source: 2
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.2d.sprite@ee8d95778bc9
+  assetPath: Packages/com.unity.2d.sprite
+  name: com.unity.2d.sprite
+  displayName: 2D Sprite
+  author:
+    name: 
+    email: 
+    url: 
+  category: 2D
+  type: 
+  description: Use Unity Sprite Editor Window to create and edit Sprite asset properties
+    like pivot, borders and Physics shape
+  errors: []
+  versions:
+    all:
+    - 1.0.0
+    compatible:
+    - 1.0.0
+    recommended: 1.0.0
+    deprecated: []
+  dependencies: []
+  resolvedDependencies: []
+  keywords:
+  - 2d
+  - sprite
+  - sprite editor window
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 1.0.0
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 1
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  assetStore:
+    productId: 
+  fingerprint: ee8d95778bc93b93d9627cabad1c44d5b6e964d8
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.0.0
+    minimumUnityVersion: 2019.2
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.cysharp.unitask@2.5.10
+  testable: 0
+  isDirectDependency: 1
+  version: 2.5.10
+  source: 1
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.cysharp.unitask@15a4a7657f99
+  assetPath: Packages/com.cysharp.unitask
+  name: com.cysharp.unitask
+  displayName: UniTask
+  author:
+    name: Cysharp, Inc.
+    email: 
+    url: https://cysharp.co.jp/en/
+  category: Task
+  type: 
+  description: Provides an efficient async/await integration to Unity.
+  errors: []
+  versions:
+    all:
+    - 1.2.0
+    - 1.3.0
+    - 1.3.1
+    - 2.0.1-preview2
+    - 2.0.2-preview3
+    - 2.0.3-preview4
+    - 2.0.4-rc1
+    - 2.0.5-rc2
+    - 2.0.6-rc3
+    - 2.0.7-rc4
+    - 2.0.8-rc5
+    - 2.0.9-rc6
+    - 2.0.10-rc7
+    - 2.0.11-rc8
+    - 2.0.12-rc9
+    - 2.0.13
+    - 2.0.14
+    - 2.0.15
+    - 2.0.16
+    - 2.0.17
+    - 2.0.18
+    - 2.0.19
+    - 2.0.20
+    - 2.0.21
+    - 2.0.22
+    - 2.0.23
+    - 2.0.24
+    - 2.0.25
+    - 2.0.26
+    - 2.0.27
+    - 2.0.28
+    - 2.0.30
+    - 2.0.31
+    - 2.0.32
+    - 2.0.33
+    - 2.0.34
+    - 2.0.35
+    - 2.0.36
+    - 2.0.37
+    - 2.1.0
+    - 2.1.1
+    - 2.1.2
+    - 2.2.0
+    - 2.2.1
+    - 2.2.2
+    - 2.2.3
+    - 2.2.4
+    - 2.2.5
+    - 2.3.0
+    - 2.3.1
+    - 2.3.2
+    - 2.3.3
+    - 2.4.0
+    - 2.4.1
+    - 2.5.0
+    - 2.5.1
+    - 2.5.2
+    - 2.5.3
+    - 2.5.4
+    - 2.5.5
+    - 2.5.6
+    - 2.5.7
+    - 2.5.8
+    - 2.5.9
+    - 2.5.10
+    compatible:
+    - 1.2.0
+    - 1.3.0
+    - 1.3.1
+    - 2.0.1-preview2
+    - 2.0.2-preview3
+    - 2.0.3-preview4
+    - 2.0.4-rc1
+    - 2.0.5-rc2
+    - 2.0.6-rc3
+    - 2.0.7-rc4
+    - 2.0.8-rc5
+    - 2.0.9-rc6
+    - 2.0.10-rc7
+    - 2.0.11-rc8
+    - 2.0.12-rc9
+    - 2.0.13
+    - 2.0.14
+    - 2.0.15
+    - 2.0.16
+    - 2.0.17
+    - 2.0.18
+    - 2.0.19
+    - 2.0.20
+    - 2.0.21
+    - 2.0.22
+    - 2.0.23
+    - 2.0.24
+    - 2.0.25
+    - 2.0.26
+    - 2.0.27
+    - 2.0.28
+    - 2.0.30
+    - 2.0.31
+    - 2.0.32
+    - 2.0.33
+    - 2.0.34
+    - 2.0.35
+    - 2.0.36
+    - 2.0.37
+    - 2.1.0
+    - 2.1.1
+    - 2.1.2
+    - 2.2.0
+    - 2.2.1
+    - 2.2.2
+    - 2.2.3
+    - 2.2.4
+    - 2.2.5
+    - 2.3.0
+    - 2.3.1
+    - 2.3.2
+    - 2.3.3
+    - 2.4.0
+    - 2.4.1
+    - 2.5.0
+    - 2.5.1
+    - 2.5.2
+    - 2.5.3
+    - 2.5.4
+    - 2.5.5
+    - 2.5.6
+    - 2.5.7
+    - 2.5.8
+    - 2.5.9
+    - 2.5.10
+    recommended: 
+    deprecated: []
+  dependencies: []
+  resolvedDependencies: []
+  keywords:
+  - async/await
+  - async
+  - Task
+  - UniTask
+  registry:
+    id: scoped:project:package.openupm.com
+    name: package.openupm.com
+    url: https://package.openupm.com
+    scopes:
+    - com.openupm
+    - com.cysharp.unitask
+    - extensions.unity.imageloader
+    isDefault: 0
+    capabilities: 0
+    configSource: 4
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 638635130442600000
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  assetStore:
+    productId: 
+  fingerprint: 15a4a7657f99294ab594ae60e20a35c8cb7eb647
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.2.0
+    minimumUnityVersion: 2018.4
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: extensions.unity.imageloader@7.0.1
+  testable: 0
+  isDirectDependency: 1
+  version: 7.0.1
+  source: 1
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/extensions.unity.imageloader@a5affff1de37
+  assetPath: Packages/extensions.unity.imageloader
+  name: extensions.unity.imageloader
+  displayName: Image Loader
+  author:
+    name: Ivan Murzak
+    email: ivan.d.murzak@gmail.com
+    url: https://github.com/IvanMurzak
+  category: 
+  type: 
+  description: Asynchronous image loading from remote or local destination. It has
+    two layers of configurable Memory and Disk cache systems.
+  errors: []
+  versions:
+    all:
+    - 1.0.0
+    - 2.0.0
+    - 2.0.1
+    - 2.0.2
+    - 2.0.3
+    - 2.0.4
+    - 3.0.0
+    - 3.0.1
+    - 4.0.0
+    - 5.0.0
+    - 5.1.0
+    - 5.1.1
+    - 5.1.2
+    - 5.1.3
+    - 5.2.0
+    - 5.3.0
+    - 5.3.1
+    - 5.3.2
+    - 5.3.3
+    - 5.4.0
+    - 6.0.0
+    - 6.0.2
+    - 7.0.0
+    - 7.0.1
+    compatible:
+    - 1.0.0
+    - 2.0.0
+    - 2.0.1
+    - 2.0.2
+    - 2.0.3
+    - 2.0.4
+    - 3.0.0
+    - 3.0.1
+    - 4.0.0
+    - 5.0.0
+    - 5.1.0
+    - 5.1.1
+    - 5.1.2
+    - 5.1.3
+    - 5.2.0
+    - 5.3.0
+    - 5.3.1
+    - 5.3.2
+    - 5.3.3
+    - 5.4.0
+    - 6.0.0
+    - 6.0.2
+    - 7.0.0
+    - 7.0.1
+    recommended: 
+    deprecated: []
+  dependencies:
+  - name: com.unity.ugui
+    version: 1.0.0
+  - name: com.cysharp.unitask
+    version: 2.5.10
+  resolvedDependencies:
+  - name: com.unity.ugui
+    version: 2.0.0
+  - name: com.unity.modules.ui
+    version: 1.0.0
+  - name: com.unity.modules.imgui
+    version: 1.0.0
+  - name: com.cysharp.unitask
+    version: 2.5.10
+  keywords:
+  - image
+  - image loader
+  - image loading
+  - image cache
+  - image placeholder
+  - async image loading
+  - memory
+  - disk
+  - future
+  registry:
+    id: scoped:project:package.openupm.com
+    name: package.openupm.com
+    url: https://package.openupm.com
+    scopes:
+    - com.openupm
+    - com.cysharp.unitask
+    - extensions.unity.imageloader
+    isDefault: 0
+    capabilities: 0
+    configSource: 4
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 638779685132430000
+  documentationUrl: 
+  hasRepository: 1
+  repository:
+    type: git
+    url: git+ssh://git@github.com/IvanMurzak/Unity-ImageLoader.git
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  assetStore:
+    productId: 
+  fingerprint: a5affff1de371c8e24c3dd6e3d3cff95258d9ec5
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 1.0.0
+    minimumUnityVersion: 2019.4
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: jillejr.newtonsoft.json-for-unity@https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#upm
+  testable: 0
+  isDirectDependency: 1
+  version: 10.0.302
+  source: 5
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/jillejr.newtonsoft.json-for-unity@f2c6cb098178
+  assetPath: Packages/jillejr.newtonsoft.json-for-unity
+  name: jillejr.newtonsoft.json-for-unity
+  displayName: Json.NET 10.0.3 for Unity
+  author:
+    name: jilleJr
+    email: 
+    url: 
+  category: Utility
+  type: library
+  description: "Json.NET is a popular high-performance JSON framework for .NET\n\nThis
+    package is a fork of Newtonsoft.Json containing custom builds targeting standalone,
+    portable (UWP, WP8), and AOT targets such as all IL2CPP builds (iOS, WebGL, Android,
+    Windows, Mac OS X, et.al).\n\nThis package is licensed under The MIT License
+    (MIT)\n\nCopyright \xA9 2019 Kalle Jillheden (jilleJr)\nhttps://github.com/jilleJr/Newtonsoft.Json-for-Unity\n\nCopyright
+    \xA9 2016 SaladLab\nhttps://github.com/SaladLab/Json.Net.Unity3D\n\nCopyright
+    \xA9 2007 James Newton-King\nhttps://github.com/JamesNK/Newtonsoft.Json\n\nSee
+    full copyrights in LICENSE.md inside package"
+  errors: []
+  versions:
+    all: []
+    compatible: []
+    recommended: 
+    deprecated: []
+  dependencies: []
+  resolvedDependencies: []
+  keywords:
+  - json
+  - json.net
+  - newtonsoft
+  - newtonsoft.json
+  - unity
+  - upm
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 1
+  repository:
+    type: git
+    url: https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: f2c6cb09817832dccd0600f291053d8d55298ee9
+    revision: upm
+  upmReserved: 
+  assetStore:
+    productId: 
+  fingerprint: f2c6cb09817832dccd0600f291053d8d55298ee9
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 
+    minimumUnityVersion: 2018.1
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.nobi.roundedcorners@https://github.com/kirevdokimov/Unity-UI-Rounded-Corners.git
+  testable: 0
+  isDirectDependency: 1
+  version: 3.5.0
+  source: 5
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.nobi.roundedcorners@33135342e868
+  assetPath: Packages/com.nobi.roundedcorners
+  name: com.nobi.roundedcorners
+  displayName: UI Rounded Corners
+  author:
+    name: 
+    email: 
+    url: 
+  category: UI
+  type: 
+  description: This package provides components and shaders that allow you to add
+    rounded corners to UI elements!
+  errors: []
+  versions:
+    all: []
+    compatible: []
+    recommended: 
+    deprecated: []
+  dependencies: []
+  resolvedDependencies: []
+  keywords:
+  - UI
+  - Shader
+  - Cg
+  - Hlsl
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 1
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 33135342e868201eb0d4cef821ecab90caca373e
+    revision: HEAD
+  upmReserved: 
+  assetStore:
+    productId: 
+  fingerprint: 33135342e868201eb0d4cef821ecab90caca373e
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 
+    minimumUnityVersion: 
+  compliance:
+    status: 0
+    violation:
+      scopePatternExpression: 
+      message: 
+      readMoreLink: 
+- packageId: com.unity.extensions@file:/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions
+  testable: 1
+  isDirectDependency: 1
+  version: 1.0.1
+  source: 3
+  resolvedPath: /Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions
+  assetPath: Packages/com.unity.extensions
+  name: com.unity.extensions
+  displayName: Unity Extensions
+  author:
+    name: Alexander Kirillov
+    email: sanya_kirilv@vk.com
+    url: 
+  category: 
+  type: 
+  description: Simple package with UI components and Utilities for work with Memory,
+    Network, Textures
+  errors: []
+  versions:
+    all: []
+    compatible: []
+    recommended: 
+    deprecated: []
+  dependencies: []
+  resolvedDependencies: []
+  keywords: []
+  registry:
+    id: main
+    name: 
+    url: https://packages.unity.com
+    scopes: []
+    isDefault: 1
+    capabilities: 7
+    configSource: 0
+    compliance:
+      status: 0
+      violations: []
+  hideInEditor: 0
+  entitlements:
+    licensingModel: 0
+  isAssetStorePackage: 0
+  datePublishedTicks: 0
+  documentationUrl: 
+  hasRepository: 0
+  repository:
+    type: 
+    url: 
+    revision: 
+    path: 
+  unityLifecycle:
+    version: 
+    nextVersion: 
+    recommendedVersion: 
+    isDeprecated: 0
+    deprecationMessage: 
+    isDiscoverable: 0
+  isDeprecated: 0
+  deprecationMessage: 
+  git:
+    hash: 
+    revision: 
+  upmReserved: 
+  assetStore:
+    productId: 
+  fingerprint: 
+  editorCompatibility:
+    compatibilityLevel: 0
+    minimumPackageVersion: 
+    minimumUnityVersion: 2019.4
   compliance:
     status: 0
     violation:

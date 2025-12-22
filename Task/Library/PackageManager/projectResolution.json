@@ -6,7 +6,8 @@
   "inputs": [
     "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/manifest.json",
     "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/packages-lock.json",
-    "/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
+    "/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1",
+    "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions/package.json"
   ],
   "outputs": {
     "com.unity.collab-proxy@2.10.0": {
@@ -28,13 +29,13 @@
       "source": "builtin",
       "testable": false
     },
-    "com.unity.inputsystem@1.15.0": {
+    "com.unity.inputsystem@1.14.2": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.inputsystem@85cf3259697c",
-      "fingerprint": "85cf3259697cccae3fcad0fbeb83999f03182c32",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.inputsystem@be6c4fd0abf5",
+      "fingerprint": "be6c4fd0abf5b9b45f956b97294032a67f3c2f4d",
       "editorCompatibility": "2021.3.0a1",
-      "version": "1.15.0",
+      "version": "1.14.2",
       "source": "registry",
       "testable": false
     },
@@ -68,13 +69,13 @@
       "source": "builtin",
       "testable": false
     },
-    "com.unity.visualscripting@1.9.9": {
+    "com.unity.visualscripting@1.9.7": {
       "name": "com.unity.visualscripting",
       "displayName": "Visual Scripting",
-      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.visualscripting@191c0d7e3b69",
-      "fingerprint": "191c0d7e3b69bc0df1b6fed3a997c4c3a765ef6a",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.visualscripting@6279e2b7c485",
+      "fingerprint": "6279e2b7c4858e56cca7f367cd38c49ef66778c9",
       "editorCompatibility": "2021.3.0a1",
-      "version": "1.9.9",
+      "version": "1.9.7",
       "source": "registry",
       "testable": false
     },
@@ -82,14 +83,6 @@
       "name": "com.unity.modules.accessibility",
       "displayName": "Accessibility",
       "resolvedPath": "/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/com.unity.modules.accessibility",
-      "version": "1.0.0",
-      "source": "builtin",
-      "testable": false
-    },
-    "com.unity.modules.adaptiveperformance@1.0.0": {
-      "name": "com.unity.modules.adaptiveperformance",
-      "displayName": "Adaptive Performance",
-      "resolvedPath": "/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/com.unity.modules.adaptiveperformance",
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
@@ -302,14 +295,6 @@
       "source": "builtin",
       "testable": false
     },
-    "com.unity.modules.vectorgraphics@1.0.0": {
-      "name": "com.unity.modules.vectorgraphics",
-      "displayName": "Vector Graphics",
-      "resolvedPath": "/Applications/Unity/Hub/Editor/6000.3.0b9/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/com.unity.modules.vectorgraphics",
-      "version": "1.0.0",
-      "source": "builtin",
-      "testable": false
-    },
     "com.unity.modules.vehicles@1.0.0": {
       "name": "com.unity.modules.vehicles",
       "displayName": "Vehicles",
@@ -349,6 +334,64 @@
       "version": "1.0.0",
       "source": "builtin",
       "testable": false
+    },
+    "com.unity.2d.sprite@1.0.0": {
+      "name": "com.unity.2d.sprite",
+      "displayName": "2D Sprite",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.unity.2d.sprite@ee8d95778bc9",
+      "fingerprint": "ee8d95778bc93b93d9627cabad1c44d5b6e964d8",
+      "editorCompatibility": "2019.2.0a1",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.cysharp.unitask@2.5.10": {
+      "name": "com.cysharp.unitask",
+      "displayName": "UniTask",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.cysharp.unitask@15a4a7657f99",
+      "fingerprint": "15a4a7657f99294ab594ae60e20a35c8cb7eb647",
+      "editorCompatibility": "2018.4.0a1",
+      "version": "2.5.10",
+      "source": "registry",
+      "testable": false
+    },
+    "extensions.unity.imageloader@7.0.1": {
+      "name": "extensions.unity.imageloader",
+      "displayName": "Image Loader",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/extensions.unity.imageloader@a5affff1de37",
+      "fingerprint": "a5affff1de371c8e24c3dd6e3d3cff95258d9ec5",
+      "editorCompatibility": "2019.4.0a1",
+      "version": "7.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "jillejr.newtonsoft.json-for-unity@https://github.com/jilleJr/Newtonsoft.Json-for-Unity.git#upm": {
+      "name": "jillejr.newtonsoft.json-for-unity",
+      "displayName": "Json.NET 10.0.3 for Unity",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/jillejr.newtonsoft.json-for-unity@f2c6cb098178",
+      "fingerprint": "f2c6cb09817832dccd0600f291053d8d55298ee9",
+      "editorCompatibility": "2018.1.0a1",
+      "version": "10.0.302",
+      "source": "git",
+      "testable": false
+    },
+    "com.nobi.roundedcorners@https://github.com/kirevdokimov/Unity-UI-Rounded-Corners.git": {
+      "name": "com.nobi.roundedcorners",
+      "displayName": "UI Rounded Corners",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Library/PackageCache/com.nobi.roundedcorners@33135342e868",
+      "fingerprint": "33135342e868201eb0d4cef821ecab90caca373e",
+      "version": "3.5.0",
+      "source": "git",
+      "testable": false
+    },
+    "com.unity.extensions@file:/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions": {
+      "name": "com.unity.extensions",
+      "displayName": "Unity Extensions",
+      "resolvedPath": "/Users/sanyakirilv/Local Files/GitHub/StankinTask/Task/Packages/com.unity.extensions",
+      "editorCompatibility": "2019.4.0a1",
+      "version": "1.0.1",
+      "source": "embedded",
+      "testable": true
     },
     "com.unity.modules.subsystems@1.0.0": {
       "name": "com.unity.modules.subsystems",
