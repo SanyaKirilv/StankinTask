@@ -3,7 +3,7 @@
     [
         {
             "name" : "Cube",
-            "delay" : 1.0,
+            "delay" : 15.0,
             "color" :
             {
                 "r": 1.0,
@@ -21,7 +21,7 @@
         },
         {
             "name" : "Cube",
-            "delay" : 3.0,
+            "delay" : 10.0,
             "color" :
             {
                 "r": 0.0,
@@ -39,7 +39,7 @@
         },
         {
             "name" : "Cylinder",
-            "delay" : 5.0,
+            "delay" : 9.0,
             "color" :
             {
                 "r": 0.0,

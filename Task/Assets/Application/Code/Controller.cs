@@ -42,7 +42,8 @@ public class Controller : MonoBehaviour
     private void Spawn(Element element)
     {
         Transform prefab = GetTransform(element.name);
-        GameObject go = Instantiate(prefab.gameObject, element.size, Quaternion.identity, this.transform);
+        GameObject go = Instantiate(prefab.gameObject, this.transform.position, Quaternion.identity, this.transform);
+        go.transform.localScale = element.size * 0.25f;
         
         MeshRenderer renderer = go.GetComponent<MeshRenderer>();
         if (renderer != null)

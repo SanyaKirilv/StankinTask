@@ -129,11 +129,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5979534856202460846, guid: 64e8a219932b548309f15a692de3f083, type: 3}
       propertyPath: Speed
-      value: 2
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 7350033404406701251, guid: 64e8a219932b548309f15a692de3f083, type: 3}
       propertyPath: m_Name
       value: Conveyor base (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7350033404406701251, guid: 64e8a219932b548309f15a692de3f083, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7875459691157571193, guid: 64e8a219932b548309f15a692de3f083, type: 3}
       propertyPath: m_LocalPosition.x
@@ -596,6 +600,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Conveyor base (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7350033404406701251, guid: 64e8a219932b548309f15a692de3f083, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7875459691157571193, guid: 64e8a219932b548309f15a692de3f083, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5
@@ -967,12 +975,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2de4f9772cbfe4b1d96055356061fb16, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Controller
-  API: 
-  LocalJSON: 
+  API: https://drive.google.com/uc?export=download&id=1CE35G8x6J04ItDCz_wyV2t6QBIxEgalC
+  LocalJSON: '{     "elements":     [         {             "name" : "Cube",            
+    "delay" : 1.0,             "color" :             {                 "r": 1.0,                
+    "g": 0.0,                 "b": 0.0,                 "a": 1.0             },            
+    "size" :             {                 "x" : 1.0,                 "y" : 1.0,                
+    "z" : 1.0              }         },         {             "name" : "Cube",            
+    "delay" : 3.0,             "color" :             {                 "r": 0.0,                
+    "g": 1.0,                 "b": 0.0,                 "a": 1.0             },            
+    "size" :             {                 "x" : 1.25,                 "y" : 1.0,                
+    "z" : 0.75              }         },         {             "name" : "Cylinder",            
+    "delay" : 5.0,             "color" :             {                 "r": 0.0,                
+    "g": 1.0,                 "b": 1.0,                 "a": 1.0             },            
+    "size" :             {                 "x" : 1.0,                 "y" : 2.0,                
+    "z" : 0.75              }         }     ] }'
   Value:
     elements: []
   Cube: {fileID: 1403478748333558897, guid: 4872970601c664796b1a6b940bdb1952, type: 3}
-  Cylinder: {fileID: 0}
+  Cylinder: {fileID: 1403478748333558897, guid: 9df51e22e9c2246a0a64da9f2e442ba2, type: 3}
 --- !u!1 &1575764588
 GameObject:
   m_ObjectHideFlags: 0
